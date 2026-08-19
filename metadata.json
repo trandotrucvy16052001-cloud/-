@@ -1,0 +1,8 @@
+{
+  "name": " L\u0027Amour est Hera — Character Archive.",
+  "description": "A vintage romantic archive for fictional characters, worlds, lore, and relationships with elegant parchment aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
